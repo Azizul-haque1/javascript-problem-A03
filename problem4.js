@@ -1,7 +1,5 @@
 /** Problem 04 - (Delete / Store) */
-// var fileName= "pdfData.jpg";
-
-var fileName= "#exp.mp4";
+var fileName= "pdfData.jpg";
 //write your code here
 
 if(fileName.includes('.pdf') || fileName.includes('.docx') || fileName.includes('#')){

@@ -1,6 +1,5 @@
 /** Problem -03 ( Medicine Planner ) */
-// var lastDay = 11 ;
-var lastDay = 6 ;
+var lastDay = 11 ;
 //write your code here
 
 for(var i = 1 ; i <= lastDay ; i++){

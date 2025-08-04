@@ -1,6 +1,5 @@
 /** Problem -02 ( Cycle or Laptop ) */
-// var money = 10000;
-var money = 1995000;
+var money = 9999;
 //write your code here
 
 
